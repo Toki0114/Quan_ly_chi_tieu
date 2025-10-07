@@ -1,0 +1,50 @@
+[
+  {
+    "id": 1,
+    "date": "15-03-2025",
+    "type": "chi",
+    "amount": 50000.0,
+    "category": "ăn uống",
+    "description": "cơm trưa"
+  },
+  {
+    "id": 2,
+    "date": "28-02-2025",
+    "type": "chi",
+    "amount": 80000.0,
+    "category": "giải trí",
+    "description": "xem phim"
+  },
+  {
+    "id": 3,
+    "date": "10-3-2025",
+    "type": "thu",
+    "amount": 2000000.0,
+    "category": "khác",
+    "description": "tiền thưởng"
+  },
+  {
+    "id": 5,
+    "date": "20-03-2025",
+    "type": "thu",
+    "amount": 30000000.0,
+    "category": "lương",
+    "description": "lương tháng 3"
+  },
+  {
+    "id": 6,
+    "date": "11-03-2025",
+    "type": "chi",
+    "amount": 200000.0,
+    "category": "mua sắm",
+    "description": "quà sinh nhật"
+  },
+  {
+    "id": 7,
+    "date": "20-11-2025",
+    "type": "chi",
+    "amount": 200000.0,
+    "category": "mua sắm",
+    "description": "quà sinh nhật"
+  }
+]
